@@ -3,15 +3,18 @@ node_modules/
 frontend/node_modules/
 backend/node_modules/
 
-# Environment variables
+# Environment variables — NEVER commit real .env
 .env
+.env.local
+.env.production
 
 # Logs
 logs/
 *.log
 npm-debug.log*
 
-# Build folders
+# Build output — Railway builds this, don't commit
+frontend/dist/
 dist/
 build/
 
